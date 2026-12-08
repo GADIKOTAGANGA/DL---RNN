@@ -7,7 +7,9 @@ To develop a Recurrent Neural Network (RNN) model for predicting stock prices us
 The problem is to develop a Recurrent Neural Network (RNN) model that can predict future stock prices using historical closing price data. The model should be trained on normalized data from the given datasets and accurately forecast stock trends.
 
 
-<img width="1072" height="348" alt="Screenshot 2026-12-01 142641" src="https://github.com/user-attachments/assets/33a12c3f-9e33-4724-97d4-5f575d3554e5" />
+<img width="932" height="788" alt="Screenshot 2026-12-08 192724" src="https://github.com/user-attachments/assets/908e404d-db2c-4bdb-9e60-2ebbf37d9391" />
+
+<img width="826" height="855" alt="Screenshot 2026-12-08 192734" src="https://github.com/user-attachments/assets/d2284fbd-c7aa-40b0-87d6-0c18debad9e0" />
 
 
 
