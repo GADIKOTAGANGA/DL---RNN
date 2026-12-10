@@ -204,4 +204,5 @@ print(f'Actual Price: {actual_prices[-1]}')
 
 
 ## RESULT
-Include your result here
+the develop a Recurrent Neural Network (RNN) model for predicting stock prices using historical closing price data is success 
+
